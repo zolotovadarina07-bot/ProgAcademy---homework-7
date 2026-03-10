@@ -1,0 +1,5 @@
+text1 = input('Enter first text: ')
+text2 = input('Enter second text: ')
+set1 = set(text1)
+set2 = set(text2)
+print(set1 & set2)
